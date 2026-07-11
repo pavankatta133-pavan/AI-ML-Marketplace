@@ -1,0 +1,6 @@
+student_id,name,domain,skill_score,aptitude_score,coding_score,experience,projects,certifications,location,skills,education
+1,Rahul,Python,88,82,91,0,4,2,Bangalore,"Python,SQL,Flask",B.Tech
+2,Amit,Java,74,79,68,1,3,1,Hyderabad,"Java,Spring,SQL",B.Tech
+3,Priya,AI,95,90,94,0,5,4,Chennai,"Python,TensorFlow,Machine Learning",M.Tech
+4,Sneha,Python,84,81,89,0,3,2,Bangalore,"Python,Django,SQL",B.Tech
+5,Arjun,Data Science,92,88,90,1,6,5,Hyderabad,"Python,Pandas,Machine Learning",M.Tech

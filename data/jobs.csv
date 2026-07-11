@@ -1,0 +1,6 @@
+job_id,company,role,required_domain,min_score,experience,location,required_skills
+101,Google,ML Engineer,AI,90,0,Bangalore,"Python,TensorFlow"
+102,TCS,Python Developer,Python,75,0,Hyderabad,"Python,Flask"
+103,Infosys,Data Analyst,Python,80,1,Chennai,"Python,SQL"
+104,Wipro,AI Engineer,AI,85,0,Bangalore,"Python,Machine Learning"
+105,Accenture,Data Scientist,Data Science,90,1,Hyderabad,"Python,Pandas"
